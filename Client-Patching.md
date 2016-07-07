@@ -6,7 +6,7 @@ _Make sure you have successfully logged into your official client at least once 
 1. Create a new folder in order to copy parts of the official client.
 2. Locate your Scrolls installation folder (usually `C:\Program Files (x86)\Scrolls`)
 3. Copy the `assets` folder found in `\game\assets` to your new folder.
-4. Copy the `Scrolls_data` folder and `Scrolls.exe` found in `\game\versions\version-1400-production\version-1400-production-natives-XXXXXXXXXXXXXXX` to your new folder.
+4. Copy the `Scrolls_data` folder and `Scrolls.exe` found in `\game\versions\version-140X-production\version-140X-production-natives-XXXXXXXXXXXXXXX` to your new folder.
 5. Copy `ScrollsPatcher.exe` found in `tools` on the repository to `\Scrolls_Data\Managed` in your new folder.
 6. Running the patcher will result in a newly created `Assembly-CSharp.dll.patched` file, rename or delete the old `Assembly-CSharp.dll` and remove the `.patched` suffix from the patched file.
 7. Create a batch file in the root directory of your new folder with: `"Scrolls.exe" --assetsDir "assets\objects" --assetIndex "assets\indexes\index-1400-production-win.json"` as the contents.
